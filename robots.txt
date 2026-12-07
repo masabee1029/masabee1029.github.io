@@ -18,3 +18,4 @@ Sitemap: https://lalrole-atelier.github.io/sitemap.xml
 Sitemap: https://masabee1029.github.io/minatokan-kasumi-guide/sitemap.xml
 Sitemap: https://masabee1029.github.io/insta-10steps/sitemap.xml
 Sitemap: https://eat-japan.github.io/sitemap.xml
+Sitemap: https://masabee1029.github.io/sitemap.xml
